@@ -25,7 +25,7 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.14.8"
-      - uses: mlugg/setup-zig@d1434d08867e3ee9daa34448df10607b98908d29 # v2
+      - uses: drawmeanelephant/zig-zouave@7bd656ed5e3e38945d4c494a28bef15496aabc1b
         with:
           version: "0.17.0"
           use-cache: true
